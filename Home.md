@@ -1,0 +1,1 @@
+This wiki may still work-in-progress and/or updating for coverage of guide and information about using my filterlists, hosts file, rulesets, etc.

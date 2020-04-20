@@ -1,4 +1,4 @@
-Home
+[Home](Home)
 
-- Other notes
-  - [Google Chrome Problematics](Google-Chrome-Problematics)
+_Other notes_
+- [Google Chrome Problematics](Google-Chrome-Problematics)

@@ -1,4 +1,20 @@
 [Home](Home)
+[Announcement and Notice](Announcement)
+[Acknowledgement](Acknowledgement)
 
-_Other notes_
+- - - - -
+
+**Filter lists details**
+- [Facebook lists](Facebook)
+- [GelboLube](GelboLube)
+
+- - - - -
+
+**Other notes**
+- [Advance setup guide for uBlock Origin](Advance-Setup-Guide-for-uBO)
 - [Google Chrome Problematics](Google-Chrome-Problematics)
+
+- - - - -
+
+**Deprecated Notes**
+- [DNS Lists for DNS66](DNS66)

@@ -6,9 +6,9 @@
 | Universal (with modded stack menu bar) | [:cat:](https://subscribe.adblockplus.org/?location=https%3A%2F%2Fgithub.com%2Fkowith337%2FPersonalFilterListCollection%2Fraw%2Fmaster%2Ffilterlist%2Fimageboard%2FGelboLube.txt&amp;title=GelboLube%20for%20Chromium%20or%20Firefox%20WebExt) [:pill:](https://subscribe.adblockplus.org/?location=https%3A%2F%2Fgitlab.com%2Fkowith337%2FPersonalFilterListCollection%2Fraw%2Fmaster%2Ffilterlist%2Fimageboard%2FGelboLube.txt&amp;title=GelboLube%20for%20Chromium%20or%20Firefox%20WebExt) | [:cat:](https://github.com/kowith337/PersonalFilterListCollection/raw/master/filterlist/imageboard/GelboLube.txt) [:pill:](https://gitlab.com/kowith337/PersonalFilterListCollection/raw/master/filterlist/imageboard/GelboLube.txt) |
 | Legacy (old custom split menu bar) | [:cat:](https://subscribe.adblockplus.org/?location=https%3A%2F%2Fgithub.com%2Fkowith337%2FPersonalFilterListCollection%2Fraw%2Fmaster%2Ffilterlist%2Fimageboard%2FGelboLube-Legacy.txt&amp;title=GelboLube%20for%20Firefox%20Legacy) [:pill:](https://subscribe.adblockplus.org/?location=https%3A%2F%2Fgitlab.com%2Fkowith337%2FPersonalFilterListCollection%2Fraw%2Fmaster%2Ffilterlist%2Fimageboard%2FGelboLube-Legacy.txt&amp;title=GelboLube%20for%20Firefox%20Legacy) | [:cat:](https://github.com/kowith337/PersonalFilterListCollection/raw/master/filterlist/imageboard/GelboLube-Legacy.txt) [:pill:](https://gitlab.com/kowith337/PersonalFilterListCollection/raw/master/filterlist/imageboard/GelboLube-Legacy.txt) |
 
-This aim to redesign cripped layouts and eliminate every ads on `Gelbooru` without allowing any ads, even it's served or generated from site itself.
+This aim to redesign cripped layouts and try to eliminating every ads on `Gelbooru` without allowing any ads, even it's served or generated from site itself.
 
-But this list was designed to use with **uBlock Origin** only, I strongly **not support AdBlockPlus**.
+But this list was designed to use with **uBlock Origin** and proper forks only, I strongly **not support AdBlockPlus**.
 
 > *You know why.*
 

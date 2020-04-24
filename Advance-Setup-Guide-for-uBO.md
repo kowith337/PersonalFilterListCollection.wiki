@@ -23,7 +23,7 @@ Please look at the **Extra installation steps for uBlock Origin** section that a
 - uBlock Filters - Annoyances *(Enhanced the shady [or maybe forcefully] interaction blocking, such as register, like/share, etc.)* 
 - uBlock Filters - Badware Risks *(Warn and block sits that potentially serve adware while you're trying to find and install popular programs)*
 - uBlock Filters - Privacy *(this will block more 3rd party ads/tracking hits)*
-- uBlock Filters - Resource abuse *(this block the resources/domains that use your machine performance, such as cryptomining, peer-to-peer CDN and such...)*
+- uBlock Filters - Resource abuse *(this block the resources/domains that abuse your system performance, such as cryptomining, peer-to-peer CDN and such...)*
 - uBlock Filters - Unbreak *(to unbreak mistaken block/hide and also fool the site that can detect content blocking)*
 - uBlock Filters - Experimental *(for testing new type of blocking, scriptlets and redirect to neutered resources)*
   - Optional because it's seems to be outdated.

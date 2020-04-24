@@ -18,3 +18,4 @@
 
 **Deprecated Notes**
 - [DNS Lists for DNS66](DNS66)
+- [Partially Bypassing Free Basics Restriction](Facebook0-Bypassing)

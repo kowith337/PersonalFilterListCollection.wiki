@@ -19,6 +19,7 @@
 ### I will...
 - Aim to preventing internal ads, tracking, unwanted connections (phone home), **zuckestions**, etc.
   - Disclaimer\: *I'm not guarantee for desktop version about removing in-feed ad posts!, also I'm still not support new layout yet.*
+    - And also, I have no interests to handle new desktop layout that use shattered `REACT` engine that scrambled every elements name, yet.
 - Keep away from any attempts that **zuckest** to installing `unfriendly for your privacy` [official apps](https://play.google.com/store/apps/developer?id=Facebook).
 - Keep away from any attempts that **zuckest** to use and/or register for related products. (Instagram for good example!)
 - Keep away from any attempts that **zuckest** to follow their related products of Facebook, include related peoples under its company.

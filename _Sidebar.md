@@ -15,6 +15,11 @@
 **Other notes**
 - [Advance setup guide for uBlock Origin](Advance-Setup-Guide-for-uBO)
 - [Google Chrome Problematics](Google-Chrome-Problematics)
+- [URL lists of AdGuard uBO compatible](AdGuardURLs)
+
+**Selfie compare**
+- [Chromium browsers on Android](Compare-ChromiumAndroid)
+- [Facebook Wrapper](Compare-FacebookWrapper)
 
 - - - - -
 

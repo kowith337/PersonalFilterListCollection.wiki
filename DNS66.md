@@ -1,14 +1,13 @@
 # DNS list table to apply in DNS66 and related apps
 
 | Provider | Support | Features | Logging | First IP | Second IP \* |
-|----------|---------|----------|---------|----------|--------------|
+| -------- | ------- | -------- | ------- | -------- | ------------ |
 | **Ads\/Tracking Block** |  |  |  |  |  |
 | [Public PiHole 🇳🇱](https://public-pihole.com) | :computer: | :closed_lock_with_key: |  | `51.158.168.202` |  |
 | [Public PiHole 🇨🇦](https://public-pihole.com) | :computer: | :closed_lock_with_key: |  | `54.39.97.51` |  |
 | [Public PiHole 🇸🇬](https://public-pihole.com) | :computer: | :closed_lock_with_key: |  | `139.99.74.182` |  |
-| [SecureDNS](https://securedns.eu) | :lock: [:lock_with_ink_pen:](https://ads-doh.securedns.eu/dns-query)[²](https://doh.securedns.eu/dns-query) | :closed_lock_with_key: :six: :no_pedestrians: | :negative_squared_cross_mark: | `146.185.167.43` | `[2a03:b0c0:0:1010::e9a:3001]` |
 | [Public PiHole 🇫🇷](https://public-pihole.com) | :computer: | :closed_lock_with_key: |  | `163.172.170.19` |  |
-| [Tiarap](https://doh.tiarap.org) | :computer: :lock: [:lock_with_ink_pen:](https://doh.tiar.app/dns-query)[²](https://doh.tiarap.org/dns-query) | :six: :no_pedestrians: | :negative_squared_cross_mark: | `174.138.21.128` | `2400:6180:0:d0::5f6e:4001` |
+| [Tiarap](https://doh.tiar.app) | :computer: :lock: [:lock_with_ink_pen:](https://doh.tiar.app/dns-query)[²](https://doh.tiarap.org/dns-query) | :six: :no_pedestrians: | :negative_squared_cross_mark: | `174.138.21.128` | `2400:6180:0:d0::5f6e:4001` |
 |  |  |  |  |  |  |
 | **No Censorship and\/or logging** \* |  |  |  |  |  |
 | [Foundation of Applied Privacy](https://appliedprivacy.net/services/dns) | :lock: [:lock_with_ink_pen:](https://doh.appliedprivacy.net/query) | :closed_lock_with_key: :six: | [:negative_squared_cross_mark:](https://appliedprivacy.net/privacy-policy) | `37.252.185.232` | `[2a00:63c1:a:229::3]` |
@@ -22,17 +21,21 @@
 | [OpenNIC](https://www.opennic.org) |  |  |  | [View Tier 1](https://servers.opennic.org/?tier=1) | [View Tier 2](https://servers.opennic.org/?tier=2) |
 |  |  |  |  |  |  |
 | **Non-standard DNS (DoT and\/or DoH)** |  |  |  |  |  |
-| [BlahDNS 🇯🇵](https://github.com/ookangzheng/blahdns) | :lock: [:lock_with_ink_pen:](https://doh-jp.blahdns.com/dns-query) | :closed_lock_with_key: :no_pedestrians: :fire: | :negative_squared_cross_mark: | `45.32.55.94` | `[2001:19f0:7001:3259:5400:02ff:fe71:0bc9]` |
+| [BlahDNS 🇯🇵](https://github.com/ookangzheng/blahdns) | [:lock:](tls://dot-jp.blahdns.com:853)[²](tls://dot-jp.blahdns.com:443) [:lock_with_ink_pen:](https://doh-jp.blahdns.com/dns-query) | :closed_lock_with_key: :no_pedestrians: :fire: | :negative_squared_cross_mark: | `45.32.55.94` | `[2001:19f0:7001:3259:5400:02ff:fe71:0bc9]` |
 | [NekoMimiRouter](https://dns-over-https.com) | [:lock_with_ink_pen:](https://dns.dns-over-https.com/dns-query) |  | [:person_with_pouting_face: :watch:](https://dns-over-https.com/privacy) (?) | `45.77.124.64` | `[2001:470:f324:0:45:77:124:64]` |
-| [BlahDNS 🇫🇮](https://github.com/ookangzheng/blahdns/#server-information) | :lock: [:lock_with_ink_pen:](https://doh-ch.blahdns.com/dns-query) | :closed_lock_with_key: :six: :no_pedestrians: :fire: | :negative_squared_cross_mark: | `95.216.212.177` | `[2a01:4f9:c010:43ce::1]` |
-| [LibreDNS](https://libredns.gr) | :lock: [:lock_with_ink_pen:](https://doh.libredns.gr/dns-query)[²](https://doh.libredns.gr/ads) | :no_pedestrians: | :negative_squared_cross_mark: | `116.203.115.192` | TLS:`dot.libredns.gr` |
+| [Snopyta DoT](https://snopyta.org/service/dns/index.html) | [:lock:](tls://fi.dot.dns.snopyta.org) [:lock_with_ink_pen:](https://doh-sg.blahdns.com/dns-query) | :six: |  | `95.216.24.230` | `[2a01:4f9:2a:1919::9301]` |
+| [BlahDNS 🇫🇮](https://github.com/ookangzheng/blahdns) | [:lock:](tls://dot-fi.blahdns.com:853)[²](tls://dot-fi.blahdns.com:443) [:lock_with_ink_pen:](https://doh-fi.blahdns.com/dns-query) | :closed_lock_with_key: :six: :no_pedestrians: :fire: | :negative_squared_cross_mark: | `95.216.212.177` | `[2a01:4f9:c010:43ce::1]` |
+| [Snopyta DoH](https://snopyta.org/service/dns/index.html) | [:lock_with_ink_pen:](https://fi.doh.dns.snopyta.org/dns-query) | :six: |  | `95.216.229.153` | `[2a01:4f9:2a:1919::21]` |
+| [LibreDNS](https://libredns.gr) | [:lock:](tls://dot.libredns.gr:853) [:lock_with_ink_pen:](https://doh.libredns.gr/dns-query)[²](https://doh.libredns.gr/ads) | :no_pedestrians: | :negative_squared_cross_mark: | `116.202.176.26` |  |
 | [Captain Nemo](https://captnemo.in/doh) | [:lock_with_ink_pen:](https://doh.captnemo.in/dns-query) |  | [:person_with_pouting_face: :watch:](https://captnemo.in/dns/privacy) (1h) | `139.59.48.222` |  |
-| [BlahDNS 🇩🇪](https://github.com/ookangzheng/blahdns/#server-information) | :lock: [:lock_with_ink_pen:](https://doh-de.blahdns.com/dns-query) | :closed_lock_with_key: :six: :no_pedestrians: :fire: | :negative_squared_cross_mark: | `159.69.198.101` | `[2a01:4f8:1c1c:6b4b::1]` |
-| [Antoine Aflalo 🇺🇸](https://www.aaflalo.me/2019/01/dns-over-https-server-aaflalo-me) | :lock: [:lock_with_ink_pen:](https://dns-nyc.aaflalo.me/dns-query) | :closed_lock_with_key: :no_pedestrians: |  | `168.235.81.167` | TLS:`dns-nyc.aaflalo.me` |
-| [Antoine Aflalo 🇨🇭](https://www.aaflalo.me/2019/01/dns-over-https-server-aaflalo-me) | :lock: [:lock_with_ink_pen:](https://dns.aaflalo.me/dns-query) | :closed_lock_with_key: :no_pedestrians: |  | `176.56.236.175` | TLS:`dns.aaflalo.me` |
+| [BlahDNS 🇸🇬](https://github.com/ookangzheng/blahdns) | [:lock:](tls://dot-sg.blahdns.com:853)[²](tls://dot-sg.blahdns.com:443) [:lock_with_ink_pen:](https://doh-sg.blahdns.com/dns-query) | :closed_lock_with_key: :six: :no_pedestrians: :fire: | :negative_squared_cross_mark: | `139.180.141.57` | `[2001:19f0:4400:6bed:5400:2ff:feb1:f9fa]` |
+| [BlahDNS 🇩🇪](https://github.com/ookangzheng/blahdns) | [:lock:](tls://dot-de.blahdns.com:853)[²](tls://dot-de.blahdns.com:443) [:lock_with_ink_pen:](https://doh-de.blahdns.com/dns-query) | :closed_lock_with_key: :six: :no_pedestrians: :fire: | :negative_squared_cross_mark: | `159.69.198.101` | `[2a01:4f8:1c1c:6b4b::1]` |
+| [Antoine Aflalo 🇺🇸](https://www.aaflalo.me/2019/01/dns-over-https-server-aaflalo-me) | [:lock:](tls://dns-nyc.aaflalo.me) [:lock_with_ink_pen:](https://dns-nyc.aaflalo.me/dns-query) | :closed_lock_with_key: :no_pedestrians: |  | `168.235.81.167` | `[2604:180:f3::42]` |
+| [Antoine Aflalo 🇨🇭](https://www.aaflalo.me/2019/01/dns-over-https-server-aaflalo-me) | [:lock:](tls://dns.aaflalo.me) [:lock_with_ink_pen:](https://dns.aaflalo.me/dns-query) | :closed_lock_with_key: :no_pedestrians: |  | `176.56.236.175` |  |
+| [BlahDNS CDN 🇺🇸] | [:lock_with_ink_pen:](https://doh1.blahdns.com/dns-query)[²](https://doh2.blahdns.com/dns-query) | :six: |  | `195.181.168.47` | `[2a02:6ea0:c40c::2]` |
 |  |  |  |  |  |  |
 | **Run by corporate** |  |  |  |  |  |
-| [CloudFlare + APNIC](https://1.1.1.1) | :computer: :lock: [:lock_with_ink_pen:](https://cloudflare-dns.com/dns-query)[²](https://mozilla.cloudflare-dns.com/dns-query) |  | [:bust_in_silhouette: :watch:](https://developers.cloudflare.com/1.1.1.1/commitment-to-privacy/privacy-policy/privacy-policy) | `1.0.0.1` | `1.1.1.1` |
+| [~~CloudFlare + APNIC~~](https://1.1.1.1) | :computer: :lock: [:lock_with_ink_pen:](https://cloudflare-dns.com/dns-query)[²](https://mozilla.cloudflare-dns.com/dns-query) |  | [:bust_in_silhouette: :watch:](https://developers.cloudflare.com/1.1.1.1/commitment-to-privacy/privacy-policy/privacy-policy) | ~~`1.0.0.1`~~ | ~~`1.1.1.1`~~ |
 | [~~Google~~](https://developers.google.com/speed/public-dns) | :computer: :lock: [:lock_with_ink_pen:](https://dns.google/dns-query)[²](https://dns.google.com/dns-query) |  | [:person_with_pouting_face: :alarm_clock:](https://developers.google.com/speed/public-dns/privacy) | ~~`8.8.4.4`~~ | ~~`8.8.8.8`~~ |
 | [Comodo Dome Shield](https://www.comodo.com/secure-dns) | :computer: | :twisted_rightwards_arrows: |  | `8.20.247.10` | `8.26.56.10` |
 | [Comodo Secure](https://www.comodo.com/secure-dns) | :computer: |:twisted_rightwards_arrows: |  | `8.20.247.20` | `8.26.56.26` |
@@ -71,6 +74,7 @@
 | **Retired** |  |  |  |  |  |
 | [eieiDNS](https://eieidns.com) | [:lock_with_ink_pen:](https://doh.eieidns.com/dns-query) | :closed_lock_with_key: :no_pedestrians: |  | `103.86.49.31` |  |
 | [DNSWarden](https://github.com/bhanupratapys/dnswarden) | :lock: [:lock_with_ink_pen:](https://doh.dnswarden.com/adblock)[²](https://doh.dnswarden.com/adblock-ecs)[³](https://doh.dnswarden.com/uncensored)[⁴](https://doh.dnswarden.com/uncensored-ecs)[⁵](https://doh.dnswarden.com/adult-filter)[⁶](https://doh.dnswarden.com/adult-filter-ecs) | :closed_lock_with_key: :no_pedestrians: | [:negative_squared_cross_mark:](https://github.com/bhanupratapys/dnswarden#privacy-policy-and-tc) | `116.203.35.255` | `116.203.70.156` |
+| [SecureDNS](https://securedns.eu) | :lock: [:lock_with_ink_pen:](https://ads-doh.securedns.eu/dns-query)[²](https://doh.securedns.eu/dns-query) | :closed_lock_with_key: :six: :no_pedestrians: | :negative_squared_cross_mark: | `146.185.167.43` | `[2a03:b0c0:0:1010::e9a:3001]` |
 | [Norton ConnectSafe](https://dns.norton.com) |  | :fire: |  | `199.85.126.10` | `199.85.127.10` |
 | [Norton + Adult](https://dns.norton.com) |  | :fire: :children_crossing: |  | `199.85.126.20` | `199.85.127.20` |
 | [Norton + Adult + Other](https://dns.norton.com) |  | :fire: :children_crossing: |  | `199.85.126.30` | `199.85.127.30` |
@@ -113,7 +117,7 @@
 | :twisted_rightwards_arrows: | Multi-servers |
 | :no_pedestrians: | Block ads and trackers |
 | :children_crossing: | Family Protection (may include adult sites filtering) |
-| :fire: | Thread blocking (Bots, Fraud, Malware, Spam) |
+| :fire: | Thread blocking (Bots, Fraud, Malware, Scam, Spam) |
 |  |  |
 | ***Logging*** | Note: you can click emoji to view their terms (if available) |
 |  | Unspecified |

@@ -2,6 +2,9 @@
 
 Not yet in my interest, but you will learn from `Instagram` since it's a good example of how `Facebook` use it properly, unlike Twitter that still possible to block something, but not for anything that come from `Facebook`.
 
+**Update**: They're planning to force all peoples to use their new design within __September__ and claim that everything will be faster, nicer, etc.
+> Yes, it's very nice for them for put every shady features that they can, all of content blockers that aim to remove sponsored posts, zuckestions and bloated features in their system will be constantly died (for desktop version), after that time, I may fully focus to handle the basic phone and touch site instead, but still no clue and any know how about any impacting to the non-desktop site versions after their forceful update.
+
 - - - - -
 
 # Halt Maintaining GelboLube Notice

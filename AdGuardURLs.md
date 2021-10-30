@@ -31,7 +31,7 @@ https://filters.adtidy.org/extension/ublock/filters/15.txt
 - [7] [Japanese sites](https://kb.adguard.com/en/general/adguard-ad-filters#japanese-filter)
 - [8] [Dutch sites](https://kb.adguard.com/en/general/adguard-ad-filters#dutch-filter)
 - [9] [Spanish/Portuguese sites](https://kb.adguard.com/en/general/adguard-ad-filters#spanishportuguese-filter)
-- [10] [Useful](https://kb.adguard.com/en/general/adguard-ad-filters#filter-for-useful-ads) (This is a Whitelist for search ads and self-promo)
+- ~~[10] [Useful](https://kb.adguard.com/en/general/adguard-ad-filters#filter-for-useful-ads) (This is a Whitelist for search ads and self-promo)~~
 - [13] [Turkish sites](https://kb.adguard.com/en/general/adguard-ad-filters#turkish-filter)
 - [16] [French sites](https://kb.adguard.com/en/general/adguard-ad-filters#french-filter)
 - [238] [Polish sites](https://kb.adguard.com/en/general/adguard-ad-filters#polish-ads-filter)

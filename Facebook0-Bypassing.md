@@ -12,7 +12,7 @@ As you probably know, `Free Basics` or Ø (Somehow formerly `internet.org`) is a
 However, there are the downside of it... (and probably why some regions resist this!)
 - You need to login to Facebook first to integrate Facebook app in their platforme named `Free Basics` into your account.
 - You may not see any photos and videos on Facebook and supported sites, even profile pictures in Facebook. (maybe...?)
-- Your personal data will be trade-off for this service, to sharing to mobile carrier that you're using, websites (on your region) that participating to `Free Basics` services to improve their ads for more accurate targeting to you!
+- Your personal data will be trade-off for this service, to sharing between mobile carrier that you're using, websites (on your region) that participating to `Free Basics` services to improve their ads for more accurate targeting to you!
 - Also it's share your data to common 3rd-party ads and tracking like `Google`!
 
 Even Facebook itself, **no matter that you're opted in to this service or not!**

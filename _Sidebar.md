@@ -9,6 +9,8 @@
 **Filter lists details**
 - [Facebook lists](Facebook)
 - [GelboLube](GelboLube)
+- [Hosts files](Welcome-to-my-hosts-files)
+- [personalDNSFilter](pDSNF-additionalHosts)
 
 - - - - -
 

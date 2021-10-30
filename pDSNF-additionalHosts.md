@@ -15,3 +15,6 @@ Since the pDNSF filter cannot load as remote rules, if you think I've overdone b
 - `!google.co.th` This is an allowed rule, that's mean anything from 'google.co.th' can be bypassed, include subs.
   - For short example, `www.google.co.th` will be allowed due to whitelist entire domain.
 - `#facebook.com` This will turn blocked rules as comment instead, other remote rules may still blocking if it have.
+
+## FAQ (Probably)
+> Coming soon!
